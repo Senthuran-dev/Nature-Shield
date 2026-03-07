@@ -1,0 +1,129 @@
+/* ============================================================
+   NATURE SHIELD — Ecosystems Table Page
+   Extends global.css
+   ============================================================ */
+
+body {
+  background-color: #f7fffa;
+}
+
+/* ── Table Container ─────────────────────────────────────────── */
+.table {
+  width: 75%;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #f7fffa;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.table h1 {
+  color: rgb(1, 42, 19);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ── Table Styles ────────────────────────────────────────────── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+th {
+  text-align: center;
+  background-color: #e0f2f1;
+  color: #004d40;
+}
+
+td {
+  text-align: left;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #f2f2f2;
+}
+
+tbody tr:hover {
+  background-color: #fff;
+}
+
+/* ── Status Cells ────────────────────────────────────────────── */
+.red {
+  background-color: rgba(255, 61, 61, 0.35);
+  text-align: center;
+  vertical-align: middle;
+  font-size: 1.3rem;
+}
+
+.green {
+  background-color: rgba(157, 248, 19, 0.45);
+  text-align: center;
+  vertical-align: middle;
+  font-size: 1.3rem;
+}
+
+/* ── Hover link style ────────────────────────────────────────── */
+.table_hover {
+  color: #09998a;
+  font-weight: bold;
+  text-decoration: none;
+  position: relative;
+}
+
+.table_hover::after {
+  content: "";
+  width: 0;
+  height: 3px;
+  background: #35c4b5;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  transition: width 0.5s;
+}
+
+.table_hover:hover::after {
+  width: 100%;
+}
+
+/* ── Header logo row ─────────────────────────────────────────── */
+.logo {
+  text-align: center;
+}
+
+#bc {
+  background-image: url("../images/nature.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.logo img {
+  width: 130px;
+  height: auto;
+  margin: auto;
+  border-radius: 30px;
+}
+
+/* ── Icon images in header row ───────────────────────────────── */
+.img_table img {
+  width: 60px;
+  height: auto;
+  display: block;
+  margin: 8px auto 0;
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .table {
+    width: 95%;
+  }
+  th, td {
+    padding: 8px;
+    font-size: 13px;
+  }
+}

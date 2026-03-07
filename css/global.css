@@ -1,0 +1,171 @@
+/* ============================================================
+   NATURE SHIELD — Global Stylesheet
+   Shared: variables, body, header, nav, footer
+   ============================================================ */
+
+:root {
+  --primary:    #09998a;
+  --secondary:  #0dbd94;
+  --accent:     #5cebdd;
+  --dark:       #070707;
+  --white:      #ffffff;
+  --bg-light:   #f3faf9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
+}
+
+/* ── Standard solid header ─────────────────────────────────── */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--secondary);
+  padding: 15px 5%;
+  border-radius: 10px;
+}
+
+/* ── Navigation ─────────────────────────────────────────────── */
+.nav_logo {
+  width: 130px;
+  border-radius: 30px;
+  margin-right: auto;
+  flex-shrink: 0;
+}
+
+.nav_links {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.nav_links ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav_links li {
+  display: inline-block;
+  margin: 0 15px;
+  position: relative;
+}
+
+.nav_links li::after {
+  content: "";
+  height: 3px;
+  width: 0;
+  background: var(--accent);
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  transition: width 0.5s;
+}
+
+.nav_links li:hover::after {
+  width: 100%;
+}
+
+.nav_links a {
+  text-decoration: none;
+  color: var(--white);
+  font-weight: bold;
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+}
+
+/* ── Footer ──────────────────────────────────────────────────── */
+footer {
+  background-color: var(--secondary);
+  margin: 50px 0 0;
+  border-radius: 10px;
+  color: var(--white);
+}
+
+.footer_container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+footer section {
+  text-align: left;
+  padding: 20px 30px;
+  margin: 10px;
+  flex: 1;
+  min-width: 200px;
+}
+
+footer section h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer ul li {
+  padding-bottom: 6px;
+}
+
+footer a {
+  font-weight: bold;
+  color: var(--white);
+  text-decoration: none;
+}
+
+footer li a {
+  font-size: 13px;
+  font-weight: normal;
+}
+
+footer li a:hover {
+  text-decoration: underline;
+}
+
+footer p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#footer-logo {
+  width: 130px;
+  height: auto;
+  border-radius: 30px;
+  margin-bottom: 10px;
+}
+
+#footer-bottom {
+  background-color: var(--primary);
+  width: 100%;
+  padding: 12px 0;
+  text-align: center;
+  border-radius: 0 0 10px 10px;
+}
+
+#footer-bottom p {
+  color: var(--white);
+  font-size: 13px;
+}
+
+#footer-bottom a:hover {
+  color: rgba(0, 255, 255, 0.75);
+}

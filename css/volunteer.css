@@ -1,0 +1,222 @@
+/* ============================================================
+   NATURE SHIELD — Volunteer / Projects Page
+   Extends global.css
+   ============================================================ */
+
+body {
+  background-color: #f7f7f7;
+}
+
+/* ── Page Heading ────────────────────────────────────────────── */
+.volunteer-programs {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.volunteer-programs > h1 {
+  color: #333;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+/* ── Filter Section ──────────────────────────────────────────── */
+.filter-section {
+  margin-bottom: 20px;
+}
+
+#sort-dropdown {
+  padding: 8px 12px;
+  font-size: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* ── Scrollable Card Row ─────────────────────────────────────── */
+.scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 15px 10px;
+  scroll-behavior: smooth;
+}
+
+/* ── Program Cards ───────────────────────────────────────────── */
+.program-card {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  min-width: 300px;
+  max-width: 340px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease-in-out;
+}
+
+.program-card:hover {
+  transform: scale(1.04);
+}
+
+.program-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.program-content {
+  padding: 15px;
+  text-align: left;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.program-content h2 {
+  font-size: 18px;
+  color: #00796b;
+  margin-bottom: 5px;
+}
+
+.program-content p {
+  font-size: 14px;
+  color: #555;
+}
+
+.apply-btn {
+  background-color: #00796b;
+  color: white;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: auto;
+  transition: background-color 0.3s;
+}
+
+.apply-btn:hover {
+  background-color: #004d40;
+}
+
+/* ── Reviews Section ─────────────────────────────────────────── */
+.reviews-section {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 30px 20px;
+  margin: 30px 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.reviews-section h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.rating-summary h3 {
+  font-size: 2.5rem;
+  color: #00796b;
+}
+
+.rating-summary p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.review-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.review-card {
+  background-color: #f7f7f7;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  max-width: 280px;
+  text-align: left;
+}
+
+.review-card h4 {
+  color: #00796b;
+  margin-bottom: 5px;
+}
+
+.review-card p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.view-more-btn {
+  background-color: #00796b;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 18px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.view-more-btn:hover {
+  background-color: #004d40;
+}
+
+/* ── Feedback Section ────────────────────────────────────────── */
+.feedback-section {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 30px 20px;
+  margin: 30px 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.feedback-section h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.feedback-section form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.feedback-section textarea,
+.feedback-section input[type="text"] {
+  width: 80%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.feedback-section textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.send-feedback-btn {
+  background-color: #00796b;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.send-feedback-btn:hover {
+  background-color: #004d40;
+}

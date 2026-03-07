@@ -1,0 +1,234 @@
+/* ============================================================
+   NATURE SHIELD — Home Page
+   Extends global.css
+   ============================================================ */
+
+/* ── Hero Banner (overrides standard header) ─────────────────── */
+header.banner {
+  width: 100%;
+  height: 100vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.5)),
+    url(../img/banner.jpg);
+  background-size: cover;
+  background-position: center;
+  border-radius: 0;
+  padding: 15px 5%;
+  align-items: flex-start;   /* nav sits at top */
+}
+
+/* ── Hero Text (positioned over banner) ─────────────────────── */
+@keyframes slideInFromTop {
+  from { transform: translateY(-300px); opacity: 0; }
+  to   { transform: translateY(0);       opacity: 1; }
+}
+
+.animate {
+  position: relative;
+}
+
+.animate h1 {
+  font-size: 70px;
+  color: #fff;
+  margin-top: -450px;
+  margin-left: 100px;
+  animation: slideInFromTop 2s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.animate p {
+  font-size: 16px;
+  color: #fff;
+  margin-left: 100px;
+  margin-top: 20px;
+  line-height: 27px;
+}
+
+/* ── Watch More Button ───────────────────────────────────────── */
+.button {
+  width: 150px;
+  padding: 15px 0;
+  text-align: center;
+  margin-left: 250px;
+  margin-top: 70px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 13px;
+  border: 2px solid #009688;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transform: translateY(-70%);
+  display: inline-block;
+  text-decoration: none;
+}
+
+.button span {
+  background: #009688;
+  height: 100%;
+  width: 0;
+  border-radius: 20px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: -1;
+  transition: width 0.5s;
+}
+
+.button:hover span { width: 100%; }
+.button:hover { border: none; }
+
+/* ── Content Cards ──────────────────────────────────────────── */
+#container {
+  background-color: var(--bg-light, #f3faf9);
+  padding: 40px 0 60px;
+}
+
+.topic h2 {
+  font-size: 2.4rem;
+  color: #333;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  width: 90%;
+  margin: 50px auto;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 10px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s;
+}
+
+.card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.card img {
+  width: 100%;
+  height: 28rem;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.card_discription {
+  background-color: rgba(51, 50, 50, 0.54);
+  width: 100%;
+  padding: 2.5em 0;
+  position: absolute;
+  color: #fff;
+  transition: height 0.8s;
+  bottom: 0;
+  height: 15%;
+  overflow: hidden;
+}
+
+.card_discription h3 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  margin: 10px 10px 8px;
+}
+
+.card_discription p {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  padding: 1rem;
+  margin-left: 10px;
+}
+
+.card_discription:hover {
+  height: 65%;
+}
+
+/* ── Mission Section ─────────────────────────────────────────── */
+.mission {
+  background-color: #e8f5e9;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 10px;
+  margin: 80px auto;
+  width: 65%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.5s ease-in-out;
+}
+
+.mission:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.mis-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mis-content h2 {
+  font-size: 2.4rem;
+  color: #333;
+}
+
+.mis-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #222;
+  margin-top: 15px;
+  margin-left: 12px;
+  max-width: 350px;
+}
+
+.target {
+  width: 180px;
+  margin-right: 30px;
+  flex-shrink: 0;
+}
+
+.target img {
+  max-width: 100%;
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+@media (max-width: 992px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .animate h1 {
+    font-size: 48px;
+    margin-left: 30px;
+  }
+  .animate p {
+    margin-left: 30px;
+  }
+  .button {
+    margin-left: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+  .mission {
+    width: 90%;
+  }
+  .mis-content {
+    flex-direction: column;
+  }
+}

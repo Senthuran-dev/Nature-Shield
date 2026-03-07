@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nature Shield — Feedback</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/feedback.css" />
+  </head>
+
+  <body>
+    <header>
+      <img class="nav_logo" src="images/logo.png" alt="Nature Shield Logo" />
+      <nav class="nav_links">
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="volunteer.html">Projects</a></li>
+          <li><a href="table.html">Ecosystems</a></li>
+          <li><a href="team.html">About Us</a></li>
+          <li><a href="sitemap.html">Site Map</a></li>
+          <li><a href="profile.html">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="feedback-wrapper">
+      <form>
+        <h1>Give Us Your Feedback</h1>
+
+        <!-- Personal Details -->
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <label for="name">* Full Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            required
+            title="Please enter your full name"
+            aria-label="Full Name"
+          />
+
+          <label for="email">* Email Address:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+            title="Please enter a valid email address"
+            aria-label="Email Address"
+          />
+
+          <label for="telephone">Contact Number:</label>
+          <input
+            type="tel"
+            id="telephone"
+            name="telephone"
+            placeholder="Enter your phone number"
+            pattern="[0-9]{10}"
+            title="Please enter a 10-digit phone number"
+            aria-label="Telephone Number"
+          />
+
+          <label for="address">Residential Address:</label>
+          <textarea
+            id="address"
+            name="address"
+            maxlength="300"
+            placeholder="Enter your home address"
+            title="Maximum 300 characters"
+            aria-label="Address"
+          ></textarea>
+        </fieldset>
+
+        <!-- Feedback Details -->
+        <fieldset>
+          <legend>Feedback Details</legend>
+
+          <label for="feedback-type">Feedback Type:</label>
+          <select id="feedback-type" name="feedback-type">
+            <option value="general-inquiry">General Inquiry</option>
+            <option value="technical-issue">Technical Issue</option>
+            <option value="website-suggestion">Website Suggestion</option>
+            <option value="bug-report">Bug Report</option>
+            <option value="content-feedback">Content Feedback</option>
+            <option value="customer-support">Customer Support Request</option>
+            <option value="other">Other</option>
+          </select>
+
+          <div class="questions">
+            <div class="question">
+              <p>Is this your first visit to our website?</p>
+              <div class="options">
+                <label><input type="radio" name="first_time" value="yes" /> Yes</label>
+                <label><input type="radio" name="first_time" value="no" />  No</label>
+              </div>
+            </div>
+
+            <div class="question">
+              <p>Was the website easy to use and informative?</p>
+              <div class="options">
+                <label><input type="radio" name="easy_navigation" value="yes" /> Yes</label>
+                <label><input type="radio" name="easy_navigation" value="no" />  No</label>
+              </div>
+            </div>
+          </div>
+
+          <label for="feedback-date">Date &amp; Time of Feedback Submission:</label>
+          <input
+            type="datetime-local"
+            id="feedback-date"
+            name="feedback-date"
+            value="2025-03-09T12:00"
+            title="Choose a date and time"
+            aria-label="Feedback Date"
+          />
+
+          <!-- Emoji Rating -->
+          <div>
+            <p>* How would you rate our service?</p>
+            <div class="emojis">
+              <input type="radio" id="sad"      name="feedback" value="sad" />
+              <label for="sad"      onclick="updateFeedback('It was worst')">&#128542;</label>
+
+              <input type="radio" id="angry"    name="feedback" value="angry" />
+              <label for="angry"    onclick="updateFeedback('It was bad')">&#128532;</label>
+
+              <input type="radio" id="neutral"  name="feedback" value="neutral" />
+              <label for="neutral"  onclick="updateFeedback('It was okay')">&#128529;</label>
+
+              <input type="radio" id="happy"    name="feedback" value="happy" />
+              <label for="happy"    onclick="updateFeedback('It was good')">&#128578;</label>
+
+              <input type="radio" id="excellent" name="feedback" value="excellent" />
+              <label for="excellent" onclick="updateFeedback('It was excellent')">&#128515;</label>
+            </div>
+            <p id="feedbackText" class="feedback-text hidden"></p>
+          </div>
+
+          <label for="message">Additional Comments or Suggestions:</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Write your feedback here..."
+            maxlength="500"
+            title="Maximum 500 characters allowed"
+          ></textarea>
+
+          <label for="attachment">Upload a File (Optional):</label>
+          <input
+            type="file"
+            id="attachment"
+            name="attachment"
+            accept=".jpg,.png,.pdf"
+            title="Only JPG, PNG, or PDF files allowed"
+          />
+        </fieldset>
+
+        <div class="button-container">
+          <button type="reset" onclick="resetFeedbackText()">Reset</button>
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+
+    <footer>
+      <div class="footer_container">
+        <section>
+          <h4>Nature Shield</h4>
+          <img id="footer-logo" src="images/logo.png" alt="Nature Shield Logo" />
+          <p>
+            Welcome to our Nature Shield website! Explore the importance of
+            preserving our land and biodiversity.<br />
+            For any questions or <a href="feedback.html">feedback</a>, please
+            feel free to reach out to us.
+          </p>
+        </section>
+        <section>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="volunteer.html">Projects</a></li>
+            <li><a href="table.html">Ecosystems</a></li>
+            <li><a href="team.html">About Us</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="sitemap.html">Site Map</a></li>
+          </ul>
+        </section>
+        <section>
+          <h4>Articles</h4>
+          <ul>
+            <li><a href="content-community.html">Community &amp; Land Conservation</a></li>
+            <li><a href="content-waste.html">Land Pollution &amp; Waste</a></li>
+            <li><a href="content-agriculture.html">Sustainable Agriculture</a></li>
+            <li><a href="content-climate.html">Climate Change &amp; Degradation</a></li>
+          </ul>
+        </section>
+      </div>
+      <div id="footer-bottom">
+        <p>Copyright &copy; 2025 Nature Shield. Designed by <a href="#">@Murugeshkumar Senthuran</a></p>
+      </div>
+    </footer>
+
+    <script>
+      function updateFeedback(text) {
+        const el = document.getElementById("feedbackText");
+        el.textContent = text;
+        el.style.visibility = "visible";
+        el.style.opacity = "1";
+        el.classList.remove("hidden");
+      }
+
+      function resetFeedbackText() {
+        const el = document.getElementById("feedbackText");
+        el.textContent = "";
+        el.style.visibility = "hidden";
+        el.style.opacity = "0";
+      }
+    </script>
+  </body>
+</html>

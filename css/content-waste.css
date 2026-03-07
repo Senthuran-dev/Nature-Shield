@@ -1,0 +1,222 @@
+/* ============================================================
+   NATURE SHIELD — Land Pollution & Waste Page
+   Extends global.css
+   ============================================================ */
+
+/* ── Banner Header ───────────────────────────────────────────── */
+header.banner {
+  width: 100%;
+  height: 35vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.3)),
+    url(../images/content_cover.png);
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 5px;
+  padding: 30px 5%;
+  align-items: flex-start;
+}
+
+/* ── Section Nav ─────────────────────────────────────────────── */
+.topic_nav {
+  display: flex;
+  justify-content: center;
+  background-color: #048679f4;
+  border-radius: 15px;
+  width: 70%;
+  margin: 20px auto;
+  padding: 5px 10px;
+}
+
+.topic_nav ul {
+  list-style: none;
+  padding: 5px 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.topic_nav ul li {
+  font-size: 15px;
+  font-weight: bold;
+  padding: 5px 20px;
+}
+
+.topic_nav ul li a {
+  color: #fff;
+  text-decoration: underline solid rgba(255, 255, 255, 0.5);
+  line-height: 25px;
+}
+
+.topic_nav ul li a:hover {
+  color: rgba(0, 255, 255, 0.8);
+}
+
+/* ── Main Content Wrapper ────────────────────────────────────── */
+.content {
+  width: 90%;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.15), rgba(17, 17, 17, 0.12)),
+    url(../images/background_content.jpg);
+  background-size: cover;
+  border-radius: 20px;
+  box-shadow: 0 5px 8px rgba(42, 41, 41, 0.8);
+  margin: 40px auto;
+  padding: 30px;
+}
+
+/* ── Topic Cards ─────────────────────────────────────────────── */
+.topic {
+  width: 80%;
+  margin: 40px auto;
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.topic h1, .topic h2 {
+  font-weight: bold;
+  text-align: center;
+  color: #2e7d32;
+}
+
+.topic p {
+  text-align: center;
+  line-height: 1.7;
+  margin: 10px 15px;
+  color: #333;
+}
+
+/* ── Pollution Sections ──────────────────────────────────────── */
+.Pollution {
+  width: 90%;
+  background-color: rgba(255, 255, 255, 0.75);
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin: 40px auto;
+  padding: 30px;
+  line-height: 1.6;
+}
+
+.Pollution h3 {
+  font-size: 1.7rem;
+  color: #2e7d32;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.Pollution h4 {
+  font-size: 1.3rem;
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.Pollution h5 {
+  font-size: 1.1rem;
+  margin: 12px 0 6px;
+}
+
+.Pollution p {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 8px;
+  line-height: 1.6;
+}
+
+.Pollution ul {
+  padding-left: 20px;
+  margin-top: 8px;
+}
+
+.Pollution ul li {
+  margin-bottom: 6px;
+}
+
+.none_dec {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* ── Image Gallery ────────────────────────────────────────────── */
+.gallery {
+  text-align: center;
+  margin: 40px auto;
+  padding: 20px;
+  width: 90%;
+}
+
+.gallery h2 {
+  font-size: 1.7rem;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.gallery-item:hover {
+  transform: scale(1.04);
+}
+
+/* ── Go-to-Top Button ────────────────────────────────────────── */
+.go-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #4fe4d5;
+  color: #fff;
+  font-size: 15px;
+  padding: 12px 15px;
+  box-shadow: 0 4px 8px rgba(24, 23, 23, 0.6);
+  cursor: pointer;
+  border-radius: 25px;
+  border: none;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 999;
+}
+
+.go-to-top:hover {
+  background-color: #0dbd94;
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .gallery-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .topic_nav {
+    width: 90%;
+  }
+}
+
+@media (max-width: 500px) {
+  .gallery-container {
+    grid-template-columns: 1fr;
+  }
+  .topic {
+    width: 95%;
+  }
+}
