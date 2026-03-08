@@ -1,15 +1,20 @@
-# Nature Shield — Protecting Life on Land
+# Nature Shield - Protecting Life on Land
 
 > A multi-page static website built with pure HTML and CSS. The site raises awareness about sustainable land use, eco-friendly farming, biodiversity conservation, and mitigating land pollution.
+
+---
 
 ## Project Overview
 
 **Nature Shield** is a website project focused on protecting and preserving life on land by promoting sustainable practices, conserving biodiversity, and restoring ecosystems. The website provides educational articles, ecosystem tables, community project tracking, and interactive feedback forms.
 
+---
+
 ## Project Structure
 
 The project is structured with a modular approach to CSS and organized media assets.
 
+```
 nature-shield/
 │
 ├── splash.html                  # Welcome splash screen with auto-redirect
@@ -32,6 +37,9 @@ nature-shield/
 │   └── ...                      # Page-specific stylesheets
 │
 └── images/                      # Optimized image assets and W3C validation screenshots
+```
+
+---
 
 ## Key Features & Technical Highlights
 
@@ -41,6 +49,8 @@ nature-shield/
 - **Accessible & Semantic:** Consistent use of ARIA attributes, standard heading hierarchies, proper form labels, and `alt` text for images.
 - **Validation:** Code is strictly checked and compliant with W3C HTML and CSS validators.
 
+---
+
 ## How to Run Locally
 
 No build tools or server setups are required. This is a static site.
@@ -49,6 +59,7 @@ No build tools or server setups are required. This is a static site.
    ```bash
    git clone https://github.com/your-username/nature-shield.git
    ```
+
 2. **Navigate and Launch:**
    ```bash
    cd nature-shield
