@@ -12,7 +12,7 @@ The project is structured with a modular approach to CSS and organized media ass
 
 nature-shield/
 │
-├── splash.html                  # Welcome splash screen with auto-redirect
+├── index.html                   # Welcome splash screen with auto-redirect
 ├── home.html                    # Main landing page with topics grid
 ├── volunteer.html               # Projects and volunteering information
 ├── table.html                   # Detailed ecosystems data table
@@ -21,7 +21,7 @@ nature-shield/
 ├── profile.html                 # User login and profile area
 ├── feedback.html                # Interactive user feedback form
 │
-├── Content Articles
+├── pages/                       # Content Articles
 │   ├── content-agriculture.html # Sustainable Land Use & Agriculture
 │   ├── content-climate.html     # Climate Change & Land Degradation
 │   ├── content-community.html   # Community Involvement in Conservation
@@ -31,7 +31,9 @@ nature-shield/
 │   ├── global.css               # Shared styles (typography, header, footer, nav)
 │   └── ...                      # Page-specific stylesheets
 │
-└── images/                      # Optimized image assets and W3C validation screenshots
+├── docs/validation/             # W3C validation screenshots
+│
+└── images/                      # Optimized image assets
 
 ## Key Features & Technical Highlights
 
@@ -53,4 +55,4 @@ No build tools or server setups are required. This is a static site.
    ```bash
    cd nature-shield
    ```
-   Simply double-click `splash.html` to open it in your default web browser.
+   Simply double-click `index.html` to open it in your default web browser.

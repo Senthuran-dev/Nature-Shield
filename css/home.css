@@ -9,7 +9,7 @@ header.banner {
   height: 100vh;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.5)),
-    url(../img/banner.jpg);
+    url(../images/banner.jpg);
   background-size: cover;
   background-position: center;
   border-radius: 0;
@@ -127,7 +127,7 @@ header.banner {
   display: block;
 }
 
-.card_discription {
+.card_description {
   background-color: rgba(51, 50, 50, 0.54);
   width: 100%;
   padding: 2.5em 0;
@@ -139,23 +139,24 @@ header.banner {
   overflow: hidden;
 }
 
-.card_discription h3 {
+.card_description h3 {
   font-size: 1.4rem;
   font-weight: bold;
   text-transform: capitalize;
   margin: 10px 10px 8px;
 }
 
-.card_discription p {
+.card_description p {
   font-size: 1rem;
   line-height: 1.5rem;
   padding: 1rem;
   margin-left: 10px;
 }
 
-.card_discription:hover {
+.card_description:hover {
   height: 65%;
 }
+
 
 /* ── Mission Section ─────────────────────────────────────────── */
 .mission {

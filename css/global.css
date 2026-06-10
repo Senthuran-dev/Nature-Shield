@@ -3,6 +3,8 @@
    Shared: variables, body, header, nav, footer
    ============================================================ */
 
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
 :root {
   --primary:    #09998a;
   --secondary:  #0dbd94;
