@@ -9,7 +9,7 @@ header.banner {
   height: 35vh;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.5)),
-    url(Images/cont.jpg);
+    url(../images/cont.jpg);
   background-size: 100% auto;
   background-repeat: no-repeat;
   background-position: center;
@@ -59,7 +59,7 @@ header.banner {
   padding: 20px;
   box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
   background-color: rgba(156, 175, 136, 0.5);
-  background-image: url(Images/conbg.jpeg);
+  background-image: url(../images/conbg.jpeg);
   background-size: cover;
   border-radius: 10px;
 }

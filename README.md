@@ -36,8 +36,7 @@ nature-shield/
 │   ├── global.css               # Shared styles (typography, header, footer, nav)
 │   └── ...                      # Page-specific stylesheets
 │
-├── docs/validation/             # W3C validation screenshots
-│
+
 └── images/                      # Optimized image assets
 ```
 
